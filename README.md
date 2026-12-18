@@ -36,7 +36,7 @@ Official implementation of **Octrees as an Explicit 3D Language**. OctLLM repres
 
 ## ✨ News
 
-- **Dec 17, 2026**: 🎉 Our paper has been accepted to **ICLR 2027**! See you in San Francisco! 🌉
+- **Dec 2026**: 🎉 Our paper has been accepted to **ICLR 2027**! See you in San Francisco! 🌉
 - **Oct 2026**: An [online demo](https://huggingface.co/spaces/hugging-apps/octllm) is now available on Hugging Face Spaces. Huge thanks to [@apolinario](https://github.com/apolinario) for building it! 🤗
 - **Oct 2026**: Release paper, code and model weights. 🚀
 
