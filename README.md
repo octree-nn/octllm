@@ -12,6 +12,7 @@
   <sup>1</sup>Peking University &nbsp; <sup>2</sup>Independent Researcher<br>
   <sup>†</sup>Corresponding author
 </p>
+<h3 align="center">ICLR 2027</h3>
 <p align="center">
   <a href="https://arxiv.org/abs/2610.02388"><img src="https://img.shields.io/badge/arXiv-2610.02388-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv: 2610.02388"></a>
   <a href="https://plurato.github.io/OctLLM-page/"><img src="https://img.shields.io/badge/Project%20Page-Website-2e7d32?logo=googlechrome&amp;logoColor=white" alt="Project Page"></a>
@@ -35,6 +36,7 @@ Official implementation of **Octrees as an Explicit 3D Language**. OctLLM repres
 
 ## ✨ News
 
+- **Dec 17, 2026**: 🎉 Our paper has been accepted to **ICLR 2027**! See you in San Francisco! 🌉
 - **Oct 2026**: An [online demo](https://huggingface.co/spaces/hugging-apps/octllm) is now available on Hugging Face Spaces. Huge thanks to [@apolinario](https://github.com/apolinario) for building it! 🤗
 - **Oct 2026**: Release paper, code and model weights. 🚀
 
